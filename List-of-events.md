@@ -1,5 +1,3 @@
-# List of events
-
 <table>
 <thead>
 <tr>
