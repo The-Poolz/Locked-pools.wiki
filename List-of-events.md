@@ -35,7 +35,7 @@
 <td align="center"><b>SplitPoolAmountFrom</b></td>
 <td align="left"><pre>
 <b>id: 0</b> NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
-<b>id: 1</b> PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)
+<b>id: 1</b> PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0xecf9e18a1013d9c8cd404f798b66152fd3499cff46f3f2938f060e064ee5ef0f#eventlog">SplitPoolAmountFrom</a>
 </td>
 </tr>
