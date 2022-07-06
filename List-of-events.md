@@ -10,21 +10,21 @@
 <tr>
 <td align="center"><b>TransferPoolOwnership</b></td>
 <td align="left"><pre>
-<b>id: 0</b>  PoolOwnershipTransfered(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
+       PoolOwnershipTransfered(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x54cbdf138be5ad711f648bc2d9e7086d29f064e8afc82e89f36f04b5c69d7e44#eventlog">TransferPoolOwnership</a></td>
 </tr>
 <tr>
 <td align="center"><b>SplitPoolAmount</b></td>
 <td align="left"><pre>
-<b>id: 0</b>  NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
-<b>id: 1</b>  PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)
+       NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
+       PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)
 </pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x3c448f482b866eb8c379a3599d0555013a2396dde327a992d38267c28abdea19#eventlog">SplitPoolAmount</a></td>
 </tr>
 <tr>
 <td align="center"><b>ApproveAllowance</b></td>
 <td align="left"><pre>
-<b>id: 0</b>  PoolApproval(uint256 PoolId, address Spender, uint256 Amount)
+       PoolApproval(uint256 PoolId, address Spender, uint256 Amount)
 </pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x947d2b2cede1496907c26dba9701a77aa98ecf8236c8210f721eba17b107b1af#eventlog">ApproveAllowance</a>
 </td>
@@ -32,8 +32,8 @@
   <tr>
 <td align="center"><b>SplitPoolAmountFrom</b></td>
 <td align="left"><pre>
-<b>id: 0</b> NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
-<b>id: 1</b> PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)</pre>
+       NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
+       PoolSplit(uint256 OldPoolId, uint256 NewPoolId, uint256 NewAmount, address NewOwner)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0xecf9e18a1013d9c8cd404f798b66152fd3499cff46f3f2938f060e064ee5ef0f#eventlog">SplitPoolAmountFrom</a>
 </td>
 </tr>
