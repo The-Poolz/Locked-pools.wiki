@@ -1,2 +1,2 @@
 Welcome to the Locked-pools wiki!
-- [List of events](https://github.com/The-Poolz/RegistrationContract/wiki/List-of-events)
+- [List of events](https://github.com/The-Poolz/Locked-pools/wiki/List-of-events)
