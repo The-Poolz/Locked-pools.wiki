@@ -11,9 +11,14 @@
 <tr>
 <td align="center"><b>PoolTransfer</b></td>
 <td align="left"><pre>
+       NewPoolCreated (uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
        PoolTransferred(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0xf0617971a2bf135a0f3c739ff07c19162a2312b78844e0021707a203905c60f2#eventlog">PoolTransferred</a></td>
-<td>0x254ab6e294cefd2a113eac7224da6e43aa4bb5e9eba10985e9c2ed69d7b4b83f</td>
+<td>
+    0x80ac7a24d80a7c119bd7e6e40364d3cfd66623092283dfabee4584c4f536488b
+    0x254ab6e294cefd2a113eac7224da6e43aa4bb5e9eba10985e9c2ed69d7b4b83f
+<br>
+</td>
 </tr>
 <tr>
 <td align="center"><b>SplitPoolAmount</b></td>
