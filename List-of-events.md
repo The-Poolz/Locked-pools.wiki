@@ -4,6 +4,7 @@
 <th align="center">functions</th>
 <th>events</th>
 <th>links</th>
+<th>topics</th>
 </tr>
 </thead>
 <tbody>
@@ -12,6 +13,7 @@
 <td align="left"><pre>
        PoolTransferred(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0xf0617971a2bf135a0f3c739ff07c19162a2312b78844e0021707a203905c60f2#eventlog">PoolTransferred</a></td>
+<td>0x254ab6e294cefd2a113eac7224da6e43aa4bb5e9eba10985e9c2ed69d7b4b83f</td>
 </tr>
 <tr>
 <td align="center"><b>SplitPoolAmount</b></td>
