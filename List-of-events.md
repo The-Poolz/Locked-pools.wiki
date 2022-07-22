@@ -8,10 +8,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="center"><b>TransferPoolOwnership</b></td>
+<td align="center"><b>PoolTransfer</b></td>
 <td align="left"><pre>
-       PoolOwnershipTransfered(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0xf0617971a2bf135a0f3c739ff07c19162a2312b78844e0021707a203905c60f2#eventlog">TransferPoolOwnership</a></td>
+       PoolTransferred(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0xf0617971a2bf135a0f3c739ff07c19162a2312b78844e0021707a203905c60f2#eventlog">PoolTransferred</a></td>
 </tr>
 <tr>
 <td align="center"><b>SplitPoolAmount</b></td>
